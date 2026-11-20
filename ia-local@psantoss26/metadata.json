@@ -1,0 +1,13 @@
+{
+  "uuid": "ia-local@psantoss26",
+  "name": "IA local",
+  "description": "Estado, consumo y uso (tokens, tok/s, histórico) de los modelos locales de llama.cpp en modo router, con botones para iniciar/parar el servicio, cargar/descargar modelos y activar el arranque automático.",
+  "shell-version": [
+    "49",
+    "50",
+    "51"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.ia-local",
+  "version": 1,
+  "url": "https://github.com/Psantoss26/ia-local"
+}

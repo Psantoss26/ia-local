@@ -1,0 +1,22 @@
+.ia-local-icon.ia-off { opacity: 0.45; }
+.ia-local-icon.ia-loading { color: #f6c343; }
+.ia-local-icon.ia-busy { color: #57e389; }
+.ia-local-icon.ia-error { color: #ff7b63; }
+
+.ia-local-panel-label { margin-left: 4px; font-feature-settings: "tnum"; }
+
+.ia-local-header { font-weight: bold; }
+.ia-local-dim { color: rgba(255, 255, 255, 0.55); }
+.ia-local-stats { font-feature-settings: "tnum"; }
+
+.ia-local-dot { font-size: 0.8em; margin-right: 6px; }
+.ia-local-dot.loaded { color: #57e389; }
+.ia-local-dot.loading { color: #f6c343; }
+.ia-local-dot.unloaded { color: rgba(255, 255, 255, 0.3); }
+
+.ia-local-model-button {
+    padding: 2px 10px;
+    border-radius: 99px;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+.ia-local-model-button:hover { background-color: rgba(255, 255, 255, 0.18); }

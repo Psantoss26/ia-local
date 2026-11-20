@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.ia-local" path="/org/gnome/shell/extensions/ia-local/">
+    <key name="service-name" type="s">
+      <default>'ia-local.service'</default>
+      <summary>Servicio systemd de usuario que arranca llama-server</summary>
+    </key>
+    <key name="server-url" type="s">
+      <default>'http://127.0.0.1:8080'</default>
+      <summary>URL del router de llama.cpp</summary>
+    </key>
+    <key name="preset-path" type="s">
+      <default>'~/ia-local/models.ini'</default>
+      <summary>Archivo de presets de modelos</summary>
+    </key>
+    <key name="refresh-seconds" type="u">
+      <range min="1" max="60"/>
+      <default>3</default>
+      <summary>Segundos entre lecturas</summary>
+    </key>
+    <key name="show-label" type="b">
+      <default>true</default>
+      <summary>Mostrar modelo y tok/s junto al icono</summary>
+    </key>
+    <key name="history-days" type="u">
+      <range min="7" max="3650"/>
+      <default>365</default>
+      <summary>Días de histórico que se guardan</summary>
+    </key>
+  </schema>
+</schemalist>
