@@ -27,3 +27,7 @@ En Wayland, cierra sesión y vuelve a entrar para cargarla.
 ```bash
 gjs -m tests/run.js
 ```
+
+## Licencia
+
+[MIT](LICENSE)
